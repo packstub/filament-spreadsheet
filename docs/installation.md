@@ -4,7 +4,7 @@
 
 - PHP 8.3 or newer
 - Laravel 12 or 13
-- Filament 4.13.3 or newer on the 4.x line, or Filament 5.8.3 or newer
+- Filament 4.17.1 or newer on the 4.x line, or Filament 5.12.1 or newer
 - A desktop browser for editing (keyboard, pointer, clipboard); on a touch screen 1.x reads, searches, filters and pages a sheet, editing by touch is planned
 
 ## 1. Require the package
