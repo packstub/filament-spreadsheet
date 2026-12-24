@@ -2,6 +2,12 @@
 
 All notable changes to `packstub/filament-spreadsheet` are documented in this file.
 
+## Unreleased
+
+- Filament 4.17.1 and 5.12.1 are the lowest supported versions: the releases before them carry security advisories
+
+**Upgrading:** Filament must be at least 4.17.1 or 5.12.1.
+
 ## 1.0.0 - 2026-11-25
 
 The first stable release. The public API (the `Spreadsheet` definition, the columns, `Filter`, the events, the config keys and the pages) now follows semantic versioning; methods marked `@internal` are not part of it.
