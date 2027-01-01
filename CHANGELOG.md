@@ -2,7 +2,7 @@
 
 All notable changes to `packstub/filament-spreadsheet` are documented in this file.
 
-## Unreleased
+## 1.1.0 - 2027-01-01
 
 - Filament 4.17.1 and 5.12.1 are the lowest supported versions: the releases before them carry security advisories
 
